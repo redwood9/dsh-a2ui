@@ -11,6 +11,7 @@
     "src/",
     "catalog/",
     "docs/",
+    "LICENSE",
     "README.md",
     "README_cn.md"
   ],
