@@ -1,4 +1,6 @@
 # dsh-a2ui — Real-Time Generative UI for DeepSeek Harness
+[![dsh.so install · dsh 0.2.3-alpha.2](https://cdn.dsh.so/badge/install/dsh-a2ui-redwood9@0.2.3-alpha.2.svg)](https://www.dsh.so/artifact/dsh-a2ui-redwood9/?ref=badge-install)
+
 
 [中文文档](README_cn.md)
 
